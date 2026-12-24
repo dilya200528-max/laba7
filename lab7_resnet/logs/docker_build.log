@@ -1,0 +1,228 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 474B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 1.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 72B 0.0s done
+#3 DONE 0.1s
+
+#4 [1/6] FROM docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+#4 resolve docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d 0.1s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 89.49MB 0.6s done
+#5 DONE 0.7s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY requirements.txt .
+#7 DONE 0.1s
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 2.496 Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cpu
+#8 6.468 Collecting torch==2.3.1+cpu (from -r requirements.txt (line 2))
+#8 7.568   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.3.1%2Bcpu-cp311-cp311-linux_x86_64.whl (190.4 MB)
+#8 25.51      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 190.4/190.4 MB 11.7 MB/s eta 0:00:00
+#8 26.01 Collecting torchvision==0.18.1+cpu (from -r requirements.txt (line 3))
+#8 26.07   Downloading https://download-r2.pytorch.org/whl/cpu/torchvision-0.18.1%2Bcpu-cp311-cp311-linux_x86_64.whl (1.6 MB)
+#8 26.29      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 7.5 MB/s eta 0:00:00
+#8 26.61 Collecting fastapi==0.111.0 (from -r requirements.txt (line 4))
+#8 26.81   Downloading fastapi-0.111.0-py3-none-any.whl.metadata (25 kB)
+#8 27.07 Collecting uvicorn==0.30.1 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 27.12   Downloading uvicorn-0.30.1-py3-none-any.whl.metadata (6.3 kB)
+#8 27.53 Collecting python-multipart==0.0.9 (from -r requirements.txt (line 6))
+#8 27.59   Downloading python_multipart-0.0.9-py3-none-any.whl.metadata (2.5 kB)
+#8 28.45 Collecting pillow==10.3.0 (from -r requirements.txt (line 7))
+#8 28.51   Downloading pillow-10.3.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.2 kB)
+#8 29.56 Collecting numpy==1.26.4 (from -r requirements.txt (line 8))
+#8 29.62   Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#8 29.67      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.0/61.0 kB 1.2 MB/s eta 0:00:00
+#8 29.93 Collecting filelock (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 30.20   Downloading filelock-4.7.0-py3-none-any.whl.metadata (2.3 kB)
+#8 30.32 Collecting typing-extensions>=4.8.0 (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 30.37   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 30.50 Collecting sympy (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 30.56   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#8 30.69 Collecting networkx (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 30.76   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+#8 30.87 Collecting jinja2 (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 30.92   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 31.05 Collecting fsspec (from torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 31.11   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#8 31.60 Collecting starlette<0.38.0,>=0.37.2 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 31.79   Downloading starlette-0.37.2-py3-none-any.whl.metadata (5.9 kB)
+#8 32.15 Collecting pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 32.21   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#8 32.26      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 3.0 MB/s eta 0:00:00
+#8 32.50 Collecting fastapi-cli>=0.0.2 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 32.56   Downloading fastapi_cli-0.0.35-py3-none-any.whl.metadata (6.8 kB)
+#8 33.02 Collecting httpx>=0.23.0 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 33.07   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+#8 33.38 Collecting ujson!=4.0.2,!=4.1.0,!=4.2.0,!=4.3.0,!=5.0.0,!=5.1.0,>=4.0.1 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 33.43   Downloading ujson-6.1.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (10.0 kB)
+#8 34.03 Collecting orjson>=3.2.1 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 34.08   Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (42 kB)
+#8 34.09      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.2/42.2 kB 237.3 MB/s eta 0:00:00
+#8 34.32 Collecting email_validator>=2.0.0 (from fastapi==0.111.0->-r requirements.txt (line 4))
+#8 34.37   Downloading email_validator-2.4.0-py3-none-any.whl.metadata (26 kB)
+#8 34.62 Collecting click>=7.0 (from uvicorn==0.30.1->uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 34.67   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 35.11 Collecting h11>=0.8 (from uvicorn==0.30.1->uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 35.17   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 35.67 Collecting httptools>=0.5.0 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 35.72   Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#8 35.97 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 36.03   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#8 36.45 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 36.50   Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#8 36.77 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 36.83   Downloading uvloop-0.24.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)
+#8 37.24 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 37.30   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#8 37.97 Collecting websockets>=10.4 (from uvicorn[standard]==0.30.1->-r requirements.txt (line 5))
+#8 38.02   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#8 38.26 Collecting dnspython>=2.0.0 (from email_validator>=2.0.0->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 38.31   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+#8 38.42 Collecting idna>=2.0.0 (from email_validator>=2.0.0->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 38.48   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#8 38.96 Collecting typer>=0.26.1 (from fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 39.01   Downloading typer-0.29.5-py3-none-any.whl.metadata (16 kB)
+#8 39.50 Collecting rich-toolkit>=0.14.8 (from fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 39.69   Downloading rich_toolkit-0.20.6-py3-none-any.whl.metadata (3.0 kB)
+#8 39.94 Collecting anyio (from httpx>=0.23.0->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 39.99   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#8 40.13 Collecting certifi (from httpx>=0.23.0->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 40.19   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#8 40.42 Collecting httpcore==1.* (from httpx>=0.23.0->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 40.48   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#8 40.65 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 40.71   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#8 41.12 Collecting annotated-types>=0.6.0 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 41.17   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 42.57 Collecting pydantic-core==2.50.5 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 42.62   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#8 43.08 Collecting typing-inspection>=0.4.4 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 43.14   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#8 43.34 Collecting mpmath<1.4,>=1.1.0 (from sympy->torch==2.3.1+cpu->-r requirements.txt (line 2))
+#8 43.40   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#8 43.94 Collecting rich>=13.7.1 (from rich-toolkit>=0.14.8->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 43.99   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#8 44.48 Collecting shellingham>=1.3.0 (from typer>=0.26.1->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 44.54   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+#8 44.78 Collecting annotated-doc>=0.0.2 (from typer>=0.26.1->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 44.83   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#8 45.31 Collecting markdown-it-py>=2.2.0 (from rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 45.37   Downloading markdown_it_py-4.4.0-py3-none-any.whl.metadata (8.1 kB)
+#8 45.61 Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 45.67   Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+#8 46.15 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.2->fastapi==0.111.0->-r requirements.txt (line 4))
+#8 46.21   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#8 46.28 Downloading fastapi-0.111.0-py3-none-any.whl (91 kB)
+#8 46.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.0/92.0 kB 8.4 MB/s eta 0:00:00
+#8 46.36 Downloading uvicorn-0.30.1-py3-none-any.whl (62 kB)
+#8 46.36    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.4/62.4 kB 31.3 MB/s eta 0:00:00
+#8 46.42 Downloading python_multipart-0.0.9-py3-none-any.whl (22 kB)
+#8 46.47 Downloading pillow-10.3.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.5 MB)
+#8 47.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 6.7 MB/s eta 0:00:00
+#8 47.21 Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+#8 49.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 6.7 MB/s eta 0:00:00
+#8 49.75 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 49.77    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 14.6 MB/s eta 0:00:00
+#8 49.83 Downloading email_validator-2.4.0-py3-none-any.whl (36 kB)
+#8 49.88 Downloading fastapi_cli-0.0.35-py3-none-any.whl (14 kB)
+#8 49.94 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 49.99 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 kB)
+#8 50.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 7.0 MB/s eta 0:00:00
+#8 50.12 Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+#8 50.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 9.6 MB/s eta 0:00:00
+#8 50.19 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#8 50.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 20.4 MB/s eta 0:00:00
+#8 50.25 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 50.26    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 12.3 MB/s eta 0:00:00
+#8 50.32 Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+#8 50.33    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 130.5/130.5 kB 9.1 MB/s eta 0:00:00
+#8 50.39 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#8 50.46    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 7.3 MB/s eta 0:00:00
+#8 50.52 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#8 50.84    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 7.1 MB/s eta 0:00:00
+#8 50.89 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#8 50.95 Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#8 51.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.8/828.8 kB 7.6 MB/s eta 0:00:00
+#8 51.12 Downloading starlette-0.37.2-py3-none-any.whl (71 kB)
+#8 51.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.9/71.9 kB 12.2 MB/s eta 0:00:00
+#8 51.19 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 51.19    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 185.3 MB/s eta 0:00:00
+#8 51.24 Downloading ujson-6.1.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (56 kB)
+#8 51.26    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.2/56.2 kB 117.4 MB/s eta 0:00:00
+#8 51.31 Downloading uvloop-0.24.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.0 MB)
+#8 51.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 7.4 MB/s eta 0:00:00
+#8 51.91 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#8 51.96    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 8.6 MB/s eta 0:00:00
+#8 52.01 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#8 52.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 9.3 MB/s eta 0:00:00
+#8 52.10 Downloading filelock-4.7.0-py3-none-any.whl (250 kB)
+#8 52.12    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 251.0/251.0 kB 11.2 MB/s eta 0:00:00
+#8 52.18 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#8 52.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 221.7/221.7 kB 11.3 MB/s eta 0:00:00
+#8 52.26 Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+#8 52.54    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 7.3 MB/s eta 0:00:00
+#8 52.60 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#8 53.44    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 7.6 MB/s eta 0:00:00
+#8 53.50 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 53.55 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#8 53.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 10.2 MB/s eta 0:00:00
+#8 53.62 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+#8 53.66    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 360.5/360.5 kB 10.7 MB/s eta 0:00:00
+#8 53.31 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#8 53.31    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.7/70.7 kB 21.8 MB/s eta 0:00:00
+#8 52.61 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#8 52.66 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#8 52.73    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 8.1 MB/s eta 0:00:00
+#8 52.79 Downloading rich_toolkit-0.20.6-py3-none-any.whl (39 kB)
+#8 52.84 Downloading typer-0.29.5-py3-none-any.whl (124 kB)
+#8 52.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.3/124.3 kB 16.2 MB/s eta 0:00:00
+#8 52.91 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#8 52.98 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#8 52.99    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 14.6 MB/s eta 0:00:00
+#8 53.05 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#8 53.10 Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+#8 53.14    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 310.7/310.7 kB 10.8 MB/s eta 0:00:00
+#8 53.19 Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+#8 53.25 Downloading markdown_it_py-4.4.0-py3-none-any.whl (100 kB)
+#8 53.26    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.2/100.2 kB 14.0 MB/s eta 0:00:00
+#8 53.32 Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+#8 53.48    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 8.1 MB/s eta 0:00:00
+#8 53.53 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#8 53.98 Installing collected packages: mpmath, websockets, uvloop, ujson, typing-extensions, sympy, shellingham, pyyaml, python-multipart, python-dotenv, pygments, pillow, orjson, numpy, networkx, mdurl, MarkupSafe, idna, httptools, h11, fsspec, filelock, dnspython, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, markdown-it-py, jinja2, httpcore, email_validator, anyio, watchfiles, torch, starlette, rich, pydantic, httpx, typer, torchvision, rich-toolkit, fastapi-cli, fastapi
+#8 71.42 Successfully installed MarkupSafe-3.0.4 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 dnspython-2.9.2 email_validator-2.4.0 fastapi-0.111.0 fastapi-cli-0.0.35 filelock-4.7.0 fsspec-2026.9.0 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.29.0 idna-3.22 jinja2-3.1.6 markdown-it-py-4.4.0 mdurl-0.1.2 mpmath-1.3.0 networkx-3.6.1 numpy-1.26.4 orjson-3.13.0 pillow-10.3.0 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.1 python-dotenv-1.2.4 python-multipart-0.0.9 pyyaml-6.0.5 rich-15.0.0 rich-toolkit-0.20.6 shellingham-1.5.4 starlette-0.37.2 sympy-1.14.0 torch-2.3.1+cpu torchvision-0.18.1+cpu typer-0.29.5 typing-extensions-4.16.0 typing-inspection-0.4.5 ujson-6.1.0 uvicorn-0.30.1 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4
+#8 71.42 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#8 71.64 
+#8 71.64 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#8 71.64 [notice] To update, run: pip install --upgrade pip
+#8 DONE 73.7s
+
+#9 [5/6] COPY app/ ./app/
+#9 DONE 0.3s
+
+#10 [6/6] COPY model/ ./model/
+#10 DONE 0.2s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 25.2s done
+#11 exporting manifest sha256:9705a01bc53215ad18ef61ad49f5b6c736efa247b0638f3957b19a4ea5f73c6a 0.0s done
+#11 exporting config sha256:b9efaeae49ff91966b7fc1709e36ae53f996c7dae2f7064a03edd6f53f911df2 0.0s done
+#11 exporting attestation manifest sha256:9ecf5230701f066686b03d3fdb4c85c5fa37babfac74cb38aa1390c5403dfb40
+#11 exporting attestation manifest sha256:9ecf5230701f066686b03d3fdb4c85c5fa37babfac74cb38aa1390c5403dfb40 0.0s done
+#11 exporting manifest list sha256:4dc1dccc2492ed4cbd501e489476969731b1baa94e828e70cf293990c65712c7 0.0s done
+#11 naming to docker.io/library/resnet-images:1.0.0 done
+#11 unpacking to docker.io/library/resnet-images:1.0.0
+#11 unpacking to docker.io/library/resnet-images:1.0.0 10.6s done
+#11 DONE 36.0s

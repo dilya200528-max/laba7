@@ -1,0 +1,8 @@
+$ curl -sS http://localhost:8000/health
+{"status":"ok","variant":"v1"}
+$ curl -sS http://localhost:8000/metadata
+{"class_names":["0","1","2","3","4","5","6","7","8","9"],"input_size":28,"in_channels":1}
+$ curl -sS -X POST http://localhost:8000/predict -F "file=@logs/sample_mnist_0.png"
+{"class_id":7,"class_name":"7","proba":[0.0,0.0001,0.0015,0.0001,0.0,0.0,0.0,0.9982,0.0001,0.0]}
+$ curl -sS -X POST http://localhost:8000/predict -F "file=@logs/sample_mnist_1.png"
+{"class_id":2,"class_name":"2","proba":[0.0,0.0001,0.9999,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}

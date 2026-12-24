@@ -1,0 +1,16 @@
+$ docker run -d --name resnet_serving -p 8000:8000 resnet-images:1.0.0
+cf7ce1bfcb45
+$ docker logs resnet_serving
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56308 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60966 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54590 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54592 - "GET /metadata HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54606 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54618 - "POST /predict HTTP/1.1" 200 OK
+$ docker images resnet-images:1.0.0
+IMAGE                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+resnet-images:1.0.0   4dc1dccc2492        1.7GB          410MB   U    
